@@ -2,10 +2,10 @@
 
 - **CRUD-operations-express-ejs-with-uploads** — [Live Demo](https://express-api-mongodb-mongoose.vercel.app/)
 - **CRUD-operations-express-ejs**
-- **beauty-full-stack** — [Live Demo](https://express-api-postgres.vercel.app/)
+- **beauty-full-stack**
 - **express-admin-hbs**
 - **fastapi-admin-panel**
-- **fortune-mail**
+- **fortune-mail** — [Live Demo](https://hovo-project.vercel.app/)
 - **my-own-bank**
 - **narek-app**
 - **nodemailer**
