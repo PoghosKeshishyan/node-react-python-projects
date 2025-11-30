@@ -1,0 +1,45 @@
+.api-page {
+    margin-top: 70px;
+    padding: 2rem;
+}
+
+.api-page h1 {
+    color: #417690;
+    font-family: 'Menlo';
+    text-shadow: 2px 2px 2px #dfe5ec;
+    -webkit-text-stroke: .7px;
+    font-size: 32px;
+}
+
+.api-page .links {
+    margin-top: 40px;
+}
+
+.api-page .links a {
+    color: #417690;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 13px;
+    font-family: 'Menlo';
+
+    &:hover {
+        background: #E2E8F0;
+    }
+}
+
+.api-page .links a span {
+    display: inline-block;
+    background: #417690;
+    color: #fff;
+    width: 70px;
+    padding: 8px 0;
+    text-align: center;
+}
+
+.api-page .links a p {
+    font-family: 'Menlo';
+    letter-spacing: 1px;
+    -webkit-text-stroke: .7px;
+}

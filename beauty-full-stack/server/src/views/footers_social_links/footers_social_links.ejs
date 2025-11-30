@@ -1,0 +1,28 @@
+<h2><%= title %></h2>
+
+<a href="/footers_social_links/create">Create New <%= title %></a>
+
+<table>
+    <tr>
+        <th>N</th>
+        <th>image URL</th>
+        <th>url</th>
+        <th>actions</th>
+    </tr>
+
+    <% footer_social_links.forEach((elem, index) => { %>
+        <tr>
+            <td><%= index + 1 %></td>
+            <td>
+                <a href="<%= elem.image %>" target="_blank">
+                    <img src="<%= elem.image %>" alt="<%= elem.image %>">
+                </a>
+            </td>
+            <td><%= elem.url %></td>
+            <td>
+                <a href="/footers_social_links/edit/<%= elem.id %>">Edit</a>
+                <a href="/footers_social_links/remove/<%= elem.id %>">Remove</a>
+            </td>
+        </tr>
+    <% }) %>
+</table>

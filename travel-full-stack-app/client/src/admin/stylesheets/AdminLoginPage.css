@@ -1,0 +1,63 @@
+.AdminLoginPage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+}
+
+.AdminLoginPage .title {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #45556C;
+    text-align: center;
+}
+
+.AdminLoginPage .title b {
+    font-weight: 900;
+}
+
+.AdminLoginPage .login-text {
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #45556C;
+    font-size: 1.8rem;
+}
+
+.AdminLoginPage form {
+    background: #45556C;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+}
+
+.AdminLoginPage form input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+    background: #ECF0F1;
+    font-size: 1rem;
+}
+
+.AdminLoginPage form input[type="submit"] {
+    border: 2px solid #45556C;
+    cursor: pointer;
+
+    &:hover {
+        background: #ced5d8;
+    }
+}
+
+@media (max-width: 470px) {
+    .AdminLoginPage form {
+        width: 90%;
+        padding: 20px;
+    }
+}

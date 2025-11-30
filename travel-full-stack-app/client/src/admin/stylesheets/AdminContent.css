@@ -1,0 +1,106 @@
+.AdminContent {
+    width: 100%;
+    margin-top: 15px;
+    overflow: hidden;
+}
+
+.AdminContent .top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #ddd;
+}
+
+.AdminContent .top-bar .title {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.AdminContent .add_btn {
+    background: #45556C;
+    color: white;
+    border: 2px solid #45556C;
+    padding: 8px 15px;
+    font-size: 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    &:hover {
+        background: #fff;
+        color: #45556C;
+    }
+}
+
+.AdminContent .main {
+    overflow-x: auto;
+    width: 100%;
+    padding-bottom: 15px;
+
+    &::-webkit-scrollbar{
+        height: .6rem;
+    }
+    
+    &::-webkit-scrollbar-track{
+        background: #cccbcb;
+    }
+    
+    &::-webkit-scrollbar-thumb{
+        border-radius: 0 0 12px 12px;
+        background: #45556C;
+        border-radius: 5px;
+    }
+}
+
+.AdminContent table {
+    border-collapse: collapse;
+    border-radius: 8px;
+    background: white;
+    font-size: 15px;
+}
+
+.AdminContent table thead tr {
+    background: #45556C;
+    color: white;
+}
+
+.AdminContent table th,
+.AdminContent table td {
+    text-align: center;
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+.AdminContent table td {
+    color: #333;
+}
+
+.AdminContent table td img {
+    width: 150px;
+    border-radius: 5px;
+}
+
+.AdminContent table td video {
+    width: 200px;
+    border-radius: 5px;
+}
+
+.AdminContent table .edit-btn,
+.AdminContent table .remove-btn {
+    cursor: pointer;
+    padding: 4px;
+    font-size: 16px;
+}
+
+.AdminContent table .edit-btn:hover {
+    color: #388e3c;
+}
+
+.AdminContent table .remove-btn:hover {
+    color: #c0392b;
+}

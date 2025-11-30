@@ -1,0 +1,26 @@
+<div class="current-page">
+  <h2>{{title}}</h2>
+
+  <a href="/admin/{{active}}/create" class="create-btn">Create New {{title}}</a>
+
+  <table>
+    <tr>
+      <th>N</th>
+      <th>Title</th>
+      <th>Description</th>
+      <th>Actions</th>
+    </tr>
+
+    {{#each data}}
+    <tr>
+      <td>{{inc @index}}</td>
+      <td>{{this.title}}</td>
+      <td>{{this.description}}</td>
+      <td>
+        <a href="/admin/{{../active}}/edit/{{this.id}}">Edit</a>
+        <a href="/admin/{{../active}}/remove/{{this.id}}" onclick="return confirm('Are you sure?');">Remove</a>
+      </td>
+    </tr>
+    {{/each}}
+  </table>
+</div>

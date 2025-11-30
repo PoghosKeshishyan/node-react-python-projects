@@ -1,0 +1,42 @@
+.AdminSelectLanguage {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    user-select: none;
+}
+
+.AdminSelectLanguage i {
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.AdminSelectLanguage .languages {
+    position: absolute;
+    top: 120%;
+    width: 40px;
+    text-align: center;
+    border-radius: 3px;
+    border: 1px solid #45556C;
+    clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+}
+
+.AdminSelectLanguage .languages.active {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+}
+
+.AdminSelectLanguage .languages p {
+    padding: 4px;
+    cursor: pointer;
+    font-size: 15px;
+    background: #fff;
+    border-bottom: 1px solid #45556C;
+
+    &:last-child {
+        border: none;
+    }
+
+    &:hover {
+        background: #94a3b8;
+        color: #fff;
+    }
+}

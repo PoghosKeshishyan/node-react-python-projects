@@ -1,0 +1,125 @@
+.AdminAddPage {
+    max-width: 700px;
+    width: 90%;
+    margin: 120px auto;
+    padding: 30px;
+    background: #fff;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.AdminAddPage h2 {
+    font-size: 28px;
+    color: #45556C;
+    margin-bottom: 30px;
+}
+
+.AdminAddPage .form-group {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #e7e7e7;
+    padding: 10px 0;
+
+    &:last-child {
+        border-bottom: none;
+    }
+}
+
+.AdminAddPage .form-group select {
+    width: 100%;
+    padding: 10px 0;
+    font-weight: 600;
+    color: #fff;
+    background-color: #45556C;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.AdminAddPage .form-group .form-label {
+    text-align: left;
+    font-weight: 600;
+    width: 400px;
+}
+
+.AdminAddPage .form-group input[type="file"] {
+    display: none;
+}
+
+.AdminAddPage .file-upload-label {
+    width: 100%;
+    padding: 10px 0;
+    font-weight: 600;
+    color: #fff;
+    background-color: #45556C;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.AdminAddPage .file-list {
+    margin-top: 30px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+    overflow: auto;
+    padding: 10px;
+    box-shadow: 0 .2rem .5rem gray;
+
+    &::-webkit-scrollbar{
+        width: .6rem;
+    }
+    
+    &::-webkit-scrollbar-track{
+        background: #cccbcb;
+    }
+    
+    &::-webkit-scrollbar-thumb{
+        background: #45556C;
+        border-radius: 5px;
+    }
+}
+
+.AdminAddPage .file-list .file p {
+    padding: 5px 0;
+}
+
+.AdminAddPage .file-list .file .image {
+    width: 140px;
+}
+
+.AdminAddPage .file-list .file img,
+.AdminAddPage .file-list .file video{
+    width: 100%;
+    height: 100%;
+}
+
+.AdminAddPage .form-group input {
+    width: 100%;
+    padding: 8px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    &:focus {
+        border-color: #45556C;
+    }
+}
+
+.AdminAddPage .save-btn {
+    margin-top: 25px;
+    background: #45556C;
+    color: #fff;
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+
+    &:hover {
+        background: #35404F;
+    }
+}

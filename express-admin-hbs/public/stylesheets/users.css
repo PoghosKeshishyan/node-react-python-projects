@@ -1,0 +1,30 @@
+.auth-form {
+    margin-top: 60px;
+    padding: 2rem;
+}
+
+.auth-form h2 {
+    font-size: 25px;
+}
+
+.auth-form form {
+    margin-top: 15px;
+}
+
+.auth-form form label,
+.auth-form form input {
+    display: block;
+}
+
+.auth-form form label {
+    width: 90px;
+    margin-top: 7px;
+    margin-bottom: 3px;
+}
+
+.auth-form form button {
+    margin-top: 15px;
+    padding: 2px 10px;
+    cursor: pointer;
+    font-size: 16px;
+}

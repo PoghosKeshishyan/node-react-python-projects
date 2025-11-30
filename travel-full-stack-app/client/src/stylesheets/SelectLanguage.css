@@ -1,0 +1,48 @@
+.SelectLanguage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    user-select: none;
+}
+
+.SelectLanguage img {
+    width: 35px;
+    cursor: pointer;
+}
+
+.SelectLanguage .languages {
+    position: absolute;
+    top: 110%;
+    width: 45px;
+    text-align: center;
+    border-radius: 3px;
+    border: 1px solid #94a3b8;
+    clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+}
+
+.SelectLanguage .languages.active {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+}
+
+.SelectLanguage .languages p {
+    padding: 4px;
+    cursor: pointer;
+    background: #fff;
+    border-bottom: 1px solid #94a3b8;
+
+    &:last-child {
+        border: none;
+    }
+
+    &:hover {
+        background: #94a3b8;
+        color: #fff;
+    }
+}
+
+@media (max-width:900px) {
+    .SelectLanguage img {
+        width: 33px;
+    }
+}

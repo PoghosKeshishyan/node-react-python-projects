@@ -1,0 +1,106 @@
+header {
+    background: var(--white);
+    position: relative;
+}
+
+header .row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 0;
+}
+
+header .row .logo {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-weight: 700;
+    font-size: 36px;
+    letter-spacing: 0.1em;
+    color: var(--green);
+}
+
+header .row .navbar {
+    display: flex;
+    align-items: center;
+}
+
+header .row .navbar a {
+    font-size: 20px;
+    color: var(--black);
+    margin-left: 30px;
+    font-weight: 500;
+
+    &:hover {
+        border-bottom: 3px solid var(--black);
+    }
+}
+
+header .row #menu-bar {
+    border: .1rem solid;
+    border-radius: .5rem;
+    font-size: 1.7rem;
+    padding: .3rem .8rem;
+    cursor: pointer;
+    display: none;
+
+    &:hover {
+        background: #eaeaea;
+    }
+}
+
+@media (max-width: 900px) {
+    header .row #menu-bar {
+        display: initial;
+    }
+
+    header .row .navbar {
+        position: absolute;
+        top: 100%;
+        right: 0;
+        left: 0;
+        background: var(--green);
+        padding: 1rem 2rem;
+        border-bottom: .1rem solid var(--gray);
+        transition: .2s linear;
+        clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+    }
+
+    header .row .navbar.active {
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    }
+
+    header .row .navbar {
+        display: initial;
+    }
+
+    header .row .navbar a {
+        display: block;
+        border-radius: .5rem;
+        padding: .8rem 1rem;
+        margin: .5rem 0;
+        background: var(--gray);
+        transition: .1s linear;
+
+        &:hover {
+            border: none;
+            background: var(--gray-2);
+        }
+    }
+}
+
+@media (max-width: 400px) {
+    header .row .logo {
+        font-size: 26px;
+    }
+
+    header .row .logo img {
+        width: 70px;
+        height: 70px;
+    }
+
+    header .row #menu-bar {
+        font-size: 1.5rem;
+        padding: .3rem .6rem;
+    }
+}

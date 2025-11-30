@@ -1,0 +1,12 @@
+<div class="api-page">
+    <h1>{{title}}</h1>
+
+    <div class="links">
+        {{#each data }}
+        <a href="{{this.path}}" target="_blank">
+            <span>GET</span> 
+            <p>{{this.path}}</p>
+        </a>
+        {{/each}}
+    </div>
+</div>

@@ -1,0 +1,49 @@
+table {
+  max-width: 900px;
+  width: 90%;
+  border-collapse: collapse;
+  margin: 130px auto 60px;
+}
+
+table tr:nth-child(even) {
+  background-color: #ddd;
+}
+
+table th, table td {
+  border-right: 1px solid #cfcece;
+  border-bottom: 1px solid #cfcece;
+  padding: 10px;
+  text-align: center;
+  font-size: 1.1rem;
+
+  &:last-child {
+    border-right: none;
+  }
+}
+
+table th {
+  background-color: #62748E;
+  color: white;
+}
+
+table td a, table td button {
+  border: none;
+  font-size: 1.2rem;
+  color: #000;
+}
+
+table td a {
+  margin-right: 5px;
+
+  &:hover {
+    color: rgb(18, 170, 18);
+  }
+}
+
+table td button {
+  cursor: pointer;
+
+  &:hover {
+    color: rgb(194, 8, 8);
+  }
+}

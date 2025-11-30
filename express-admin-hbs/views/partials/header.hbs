@@ -1,0 +1,16 @@
+<header>
+    <a href="/" class="logo">
+        <b>TRAVEL</b> Admin Panel
+    </a>
+
+    <div class="auth">
+        {{#if user}}
+        <a href="/admin">Admin Dashboard</a>
+        <a href="/api-list">API Endpoints</a>
+        <a href="/users/logout">Logout</a>
+        {{else}}
+        <a href="/users/login">Login</a>
+        <a href="/users/register">Register</a>
+        {{/if}}
+    </div>
+</header>

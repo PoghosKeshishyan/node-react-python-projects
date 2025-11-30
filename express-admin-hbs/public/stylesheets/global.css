@@ -1,0 +1,170 @@
+@font-face {
+  font-family: 'Menlo';
+  src: url('/fonts/MENLO-REGULAR.TTF') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style-type: none;
+  text-decoration: none;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.content {
+  margin-left: 300px;
+}
+
+.content.no-sidebar {
+  margin-left: 0;
+}
+
+.error-text {
+  color: red;
+  margin-top: 15px;
+}
+
+.current-page {
+  margin-top: 60px;
+  padding: 2rem;
+}
+
+.current-page h2 {
+  font-size: 26px;
+}
+
+.current-page .create-btn {
+  font-size: 18px;
+  margin: 20px 0;
+  display: block;
+  color: blue;
+}
+
+.current-page table {
+  min-width: 400px;
+  border-collapse: collapse;
+}
+
+.current-page td,
+.current-page th {
+  border: 1px solid #c5c4c4;
+  padding: 8px;
+
+  &:first-child {
+    text-align: center;
+  }
+}
+
+.current-page tr:nth-child(even) {
+  background-color: #e5e6ea;
+}
+
+.current-page table a {
+  color: blue;
+}
+
+.current-page img {
+  width: 200px;
+  height: 8rem;
+  object-fit: contain;
+}
+
+.current-page video {
+  width: 250px;
+  height: 10rem;
+  object-fit: contain;
+}
+
+.current-page img {
+  object-fit: cover;
+}
+
+.current-page video {
+  background: #000;
+}
+
+.current-page.gallery h2,
+.current-page.gallery hr {
+  margin: 15px 0;
+}
+
+.current-page.gallery .upload-form * {
+  font-size: 15px;
+}
+
+.current-page.gallery .upload-form button {
+  padding: 1px 6px;
+  cursor: pointer;
+}
+
+.current-page.gallery .media-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.current-page.gallery .media-container .box {
+  width: 275px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.226);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: space-between;
+}
+
+.current-page.gallery .media-container .box video,
+.current-page.gallery .media-container .box img {
+  width: 100%;
+  height: 12rem;
+  object-fit: contain;
+  background: #000;
+}
+
+.current-page.gallery .media-container .box img {
+  object-fit: cover;
+}
+
+.current-page.gallery .media-container .box form button {
+  padding: 1px 6px;
+  margin-bottom: 10px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.action-page {
+  margin-top: 60px;
+  padding: 2rem;
+}
+
+.action-page form {
+  margin-top: 15px;
+}
+
+.action-page form label,
+.action-page form textarea,
+.action-page form input {
+  display: block;
+}
+
+.action-page form textarea {
+  width: 165px;
+  height: 80px;
+}
+
+.action-page form label {
+  width: 90px;
+  margin-top: 7px;
+  margin-bottom: 3px;
+}
+
+.action-page form button {
+  margin-top: 15px;
+  padding: 2px 10px;
+  cursor: pointer;
+  font-size: 16px;
+}

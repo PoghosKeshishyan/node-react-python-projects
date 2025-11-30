@@ -1,0 +1,138 @@
+{
+    "header": {
+        "logo": {
+            "id": "757f6af8-1b3b-4970-9b30-0096a4a0b0c2",
+            "image": "/images/logo.svg",
+            "title": "BEAUTY"
+        },
+        "navbar": [
+            {
+                "id": "22418afa-f137-4189-a30b-a7be27ed1eee",
+                "title": "Salon",
+                "url": "/"
+            },
+            {
+                "id": "53b5c0c2-e25f-43fe-b760-511f8cedaa18",
+                "title": "Barbershop",
+                "url": "/"
+            },
+            {
+                "id": "082d5bdf-7a77-473d-929f-b0b3a5af4b70",
+                "title": "Manicure",
+                "url": "/"
+            },
+            {
+                "id": "837836d1-be21-458b-80ff-0ca4b68c68f9",
+                "title": "Pedicure",
+                "url": "/"
+            },
+            {
+                "id": "7137a4de-93a7-4562-adb8-5aa5acbf090e",
+                "title": "Massage",
+                "url": "/"
+            }
+        ]
+    },
+    "intro": {
+        "id": "1b36166f-a36c-4774-9f42-cae3a1c5d3f3",
+        "image": "/images/intro-bg.png",
+        "title": "Super chair",
+        "descr": "The text of the action always reflects the essence, and not just chatter, so be careful",
+        "btn_text": "Read more",
+        "btn_url": "/"
+    },
+    "offers": {
+        "offers_heading": {
+            "id": "b55fea60-cfdf-4b4c-abc7-ebb5d21e3e99",
+            "heading": "Offers"
+        },
+        "offers_items": [
+            {
+                "id": "25ecb905-ff3c-44c2-b1e6-a03ef434d436",
+                "image": "/images/chair.png",
+                "descr": "Hairdressing chair \"Norm\" hydraulic",
+                "price": "$9,900",
+                "btn_text": "BUY",
+                "btn_url": "/"
+            },
+            {
+                "id": "bc15f706-bd99-4f24-928a-fd345e22eda3",
+                "image": "/images/chair.png",
+                "descr": "Hairdressing chair \"Norm\" hydraulic",
+                "price": "$9,900",
+                "btn_text": "BUY",
+                "btn_url": "/"
+            },
+            {
+                "id": "34302ddf-7c36-47e6-90b7-a8c37d653546",
+                "image": "/images/chair.png",
+                "descr": "Hairdressing chair \"Norm\" hydraulic",
+                "price": "$9,900",
+                "btn_text": "BUY",
+                "btn_url": "/"
+            },
+            {
+                "id": "f0bf5f67-32fd-4aad-a03f-c364693bb2f3",
+                "image": "/images/chair.png",
+                "descr": "Hairdressing chair \"Norm\" hydraulic",
+                "price": "$9,900",
+                "btn_text": "BUY",
+                "btn_url": "/"
+            }
+        ]
+    },
+    "feedback": {
+        "feedback_heading": {
+            "id": "3c59739e-6022-44e1-9971-989cc0bdc892",
+            "heading": "Feedback"
+        },
+        "feedback_contacts": [
+            {
+                "id": "1a15a372-1cec-425f-b1d0-541b0a364a50",
+                "image": "/images/mail-icon.svg",
+                "title": "Receive bonuses and gifts",
+                "descr": "Every month we raffle off $10,000 for our clients. Get exclusive discounts and bonuses when buying chairs!-",
+                "btn_text": "Go to email",
+                "btn_url": "mailto:example@mail.ru"
+            },
+            {
+                "id": "b1186951-16f2-47b7-8a9f-fd56d3f79473",
+                "image": "/images/map.png",
+                "title": "Come visit us",
+                "descr": "Every month we raffle off $10,000 for our clients. Get exclusive discounts and bonuses when buying chairs!",
+                "btn_text": "Map of shops",
+                "btn_url": "https://maps.app.goo.gl/YEzV6QsjyjUcWjoh6"
+            }
+        ]
+    },
+    "footer": {
+        "footer_social_links": [
+            {
+                "id": "011a4161-98b1-4917-a265-d115414cdf47",
+                "image": "/images/youtube-icon.svg",
+                "url": "https://www.youtube.com/"
+            },
+            {
+                "id": "75d22428-7038-48fb-9f0d-e28a67275583",
+                "image": "/images/vk-icon.svg",
+                "url": "https://vk.com/"
+            },
+            {
+                "id": "9c905634-53c3-44d6-b796-582da02a3c25",
+                "image": "/images/facebook-icon.svg",
+                "url": "https://www.facebook.com/"
+            },
+            {
+                "id": "ae312879-f182-4f52-9384-d22f52bcb1d8",
+                "image": "/images/instagram-icon.svg",
+                "url": "https://www.instagram.com/"
+            }
+        ],
+        "footer_feedback": {
+            "id": "e6999bd9-ccb6-4b1f-90da-b6b74d8b331a",
+            "address": "198555, Nevsky pr. 140, office 140",
+            "phone": "8 (812) 123-45-67",
+            "btn_text": "Call us"
+        }
+    }
+}

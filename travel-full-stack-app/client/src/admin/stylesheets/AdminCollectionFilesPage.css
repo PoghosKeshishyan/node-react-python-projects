@@ -1,0 +1,147 @@
+.AdminCollectionFilesPage {
+    margin: 100px 0;
+}
+
+.AdminCollectionFilesPage .title {
+    width: 90%;
+    margin: 30px auto;
+    color: #45556C;
+    font-size: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.AdminCollectionFilesPage .title .add_btn {
+    background: #45556C;
+    color: #fff;
+    padding: 10px 20px;
+    border: 2px solid #45556C;
+    margin-right: 10px;
+    font-size: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+
+    &:hover {
+        background: #fff;
+        color: #45556C;
+    }
+}
+
+.AdminCollectionFilesPage .title .add_btn i {
+    margin-right: 13px;
+}
+
+.AdminCollectionFilesPage .folders {
+    width: 90%;
+    margin: 30px auto;
+}
+
+.AdminCollectionFilesPage .folders .folder {
+    background: #45556C;
+    color: #fff;
+    padding: 8px 15px;
+    border: 2px solid #45556C;
+    margin-right: 10px;
+    font-size: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+
+    &:hover {
+        background: #fff;
+        color: #45556C;
+    }
+}
+
+.AdminCollectionFilesPage .folders .folder.active {
+    background: #fff;
+    color: #45556C;
+}
+
+.AdminCollectionFilesPage table {
+    border-collapse: collapse;
+    border-radius: 8px;
+    overflow: hidden;
+    background: white;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.AdminCollectionFilesPage table thead tr {
+    background: #45556C;
+    color: white;
+}
+
+.AdminCollectionFilesPage table th,
+.AdminCollectionFilesPage table td {
+    text-align: center;
+    border: 1px solid #ddd;
+    padding: 10px 10px;
+}
+
+.AdminCollectionFilesPage table td {
+    color: #333;
+}
+
+.AdminCollectionFilesPage table td.copy-area {
+    position: relative;
+}
+
+.AdminCollectionFilesPage table td.copy-area button {
+    font-size: 20px;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    cursor: pointer;
+    color: green;
+
+    &:hover {
+        transform: translateY(-2px);
+    }
+
+    &:active {
+        transform: translateY(2px);
+    }
+}
+
+.AdminCollectionFilesPage table td.copy-area button span {
+    margin-right: 10px;
+    font-size: .9rem;
+    color: green;
+}
+
+.AdminCollectionFilesPage table td img {
+    width: 120px;
+    border-radius: 5px;
+}
+
+.AdminCollectionFilesPage table td video {
+    width: 230px;
+    border-radius: 5px;
+}
+
+.AdminCollectionFilesPage table .edit-btn,
+.AdminCollectionFilesPage table .remove-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.AdminCollectionFilesPage table .edit-btn {
+    color: #4caf50;
+}
+
+.AdminCollectionFilesPage table .remove-btn {
+    color: #e74c3c;
+}
+
+.AdminCollectionFilesPage table .edit-btn:hover {
+    color: #388e3c;
+}
+
+.AdminCollectionFilesPage table .remove-btn:hover {
+    color: #c0392b;
+}

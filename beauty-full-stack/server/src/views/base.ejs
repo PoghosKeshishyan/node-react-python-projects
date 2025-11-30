@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="/stylesheets/style.css">
+    <link rel="shortcut icon" href="/images/logo.svg" type="image/svg">
+    <title>Beauty - <%= title %></title>
+</head>
+<body>
+
+    <div class="wrapper">
+        <%- include('partials/header') %>
+
+        <div class="container">
+            <%- body %>
+        </div>
+
+        <%- include('partials/footer') %>
+    </div>
+
+</body>
+</html>

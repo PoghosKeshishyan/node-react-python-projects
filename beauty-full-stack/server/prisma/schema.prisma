@@ -1,0 +1,85 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id       String @id @default(uuid())
+  username String @unique
+  password String
+}
+
+model Item {
+  id          String @id @default(uuid())
+  title       String
+  description String
+}
+
+model Logo {
+  id    String @id @default(uuid())
+  image String
+  title String
+}
+
+model Navbar {
+  id    String @id @default(uuid())
+  title String
+  url   String
+}
+
+model Intro {
+  id       String @id @default(uuid())
+  image    String
+  title    String
+  descr    String
+  btn_text String
+  btn_url  String
+}
+
+model Offers_heading {
+  id      String @id @default(uuid())
+  heading String
+}
+
+model Offers_item {
+  id       String @id @default(uuid())
+  image    String
+  descr    String
+  price    String
+  btn_text String
+  btn_url  String
+}
+
+model Feedback_heading {
+  id      String @id @default(uuid())
+  heading String
+}
+
+model Feedback_contact {
+  id       String @id @default(uuid())
+  image    String
+  title    String
+  descr    String
+  btn_text String
+  btn_url  String
+}
+
+model Footer_social_link {
+  id    String @id @default(uuid())
+  image String
+  url   String
+}
+
+model Footer_feedback {
+  id       String @id @default(uuid())
+  address  String
+  phone    String
+  btn_text String
+}

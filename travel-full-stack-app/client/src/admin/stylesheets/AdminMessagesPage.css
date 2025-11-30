@@ -1,0 +1,39 @@
+.AdminMessagesPage {
+    margin: 100px 30px;
+}
+
+.AdminMessagesPage .title {
+    font-size: 28px;
+}
+
+.AdminMessagesPage table {
+    margin-top: 35px;
+    border-collapse: collapse;
+    border-radius: 8px;
+}
+
+.AdminMessagesPage table thead tr {
+    background: #45556C;
+    color: white;
+}
+
+.AdminMessagesPage table tbody tr:hover {
+    background: #45556c27;
+}
+
+.AdminMessagesPage table th,
+.AdminMessagesPage table td {
+    text-align: center;
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+.AdminMessagesPage table #remove-btn {
+    cursor: pointer;
+    padding: 4px;
+    font-size: 16px;
+
+    &:hover {
+        color: #c0392b;
+    }
+}

@@ -1,0 +1,26 @@
+<h2><%= title %></h2>
+
+<a href="/footers_feedback/create">Create New <%= title %></a>
+
+<table>
+    <tr>
+        <th>N</th>
+        <th>address</th>
+        <th>phone</th>
+        <th>btn_text</th>
+        <th>actions</th>
+    </tr>
+
+    <% footers_feedback.forEach((elem, index) => { %>
+        <tr>
+            <td><%= index + 1 %></td>
+            <td><%= elem.address %></td>
+            <td><%= elem.phone %></td>
+            <td><%= elem.btn_text %></td>
+            <td>
+                <a href="/footers_feedback/edit/<%= elem.id %>">Edit</a>
+                <a href="/footers_feedback/remove/<%= elem.id %>">Remove</a>
+            </td>
+        </tr>
+    <% }) %>
+</table>

@@ -1,0 +1,612 @@
+{
+  "messages": [
+    {
+      "id": "c7ab",
+      "name": "Poghos Keshishyan",
+      "email": "poghos@mail.ru",
+      "message": "Good Travel !!!!"
+    },
+    {
+      "id": "3061",
+      "name": "Astghik Mkrtchyan",
+      "email": "astx22@mail.ru",
+      "message": "GOOOODDD TRAVELLLLLLLLLL"
+    },
+    {
+      "id": "8f7e",
+      "name": "Poghos 2",
+      "email": "poghos@mail.ru",
+      "message": "My messsageMy messsageMy messsageMy messsageMy messsageMy messsage"
+    },
+    {
+      "id": "182d",
+      "name": "Погос",
+      "email": "p@mail.ru",
+      "message": "новая смс"
+    },
+    {
+      "id": "dc16",
+      "name": "Gayush",
+      "email": "gat@mail.ru",
+      "message": "123"
+    },
+    {
+      "id": "c2ff",
+      "name": "Astx",
+      "email": "astx@mail.ru",
+      "message": "123"
+    }
+  ],
+  "header_content": [
+    {
+      "id": 123,
+      "logo": "Travel",
+      "menubar_icon_url": "/images/header/menubar.png",
+      "languages_icon_url": "/images/header/languages-icon.png",
+      "languages": "en/ru"
+    }
+  ],
+  "navbar": [
+    {
+      "id": "1",
+      "lang": "en",
+      "url": "#",
+      "title": "Home"
+    },
+    {
+      "id": "2",
+      "lang": "en",
+      "url": "#about",
+      "title": "About Us"
+    },
+    {
+      "id": "3",
+      "lang": "en",
+      "url": "#gallery",
+      "title": "Gallery"
+    },
+    {
+      "id": "4",
+      "lang": "en",
+      "url": "#reviews",
+      "title": "Reviews"
+    },
+    {
+      "id": "5",
+      "lang": "en",
+      "url": "#contact",
+      "title": "Contact Us"
+    },
+    {
+      "id": "6",
+      "lang": "ru",
+      "url": "#",
+      "title": "Главная"
+    },
+    {
+      "id": "7",
+      "lang": "ru",
+      "url": "#about",
+      "title": "О нас"
+    },
+    {
+      "id": "8",
+      "lang": "ru",
+      "url": "#gallery",
+      "title": "Галерея"
+    },
+    {
+      "id": "9",
+      "lang": "ru",
+      "url": "#reviews",
+      "title": "Отзывы"
+    },
+    {
+      "id": "10",
+      "lang": "ru",
+      "url": "#contact",
+      "title": "Контакты"
+    }
+  ],
+  "slider": [
+    {
+      "id": "1",
+      "lang": "en",
+      "title": "Welcome to our travel portal",
+      "vid_url": "/images/slider/slide1.mp4",
+      "descr": "Experience seamless travel booking today.",
+      "btn_text": "Discover more",
+      "btn_url": "/"
+    },
+    {
+      "id": "2",
+      "lang": "en",
+      "title": "Dream. Explore. Discover.",
+      "vid_url": "/images/slider/slide2.mp4",
+      "descr": "Join us for unforgettable journeys worldwide.",
+      "btn_text": "Discover more",
+      "btn_url": "/"
+    },
+    {
+      "id": "3",
+      "lang": "en",
+      "title": "Explore the world",
+      "vid_url": "/images/slider/slide3.mp4",
+      "descr": "Discover unique cultures and breathtaking landscapes.",
+      "btn_text": "Discover more",
+      "btn_url": "/"
+    },
+    {
+      "id": "4",
+      "lang": "en",
+      "title": "Adventure awaits",
+      "vid_url": "/images/slider/slide4.mp4",
+      "descr": "Embark on thrilling adventures and new experiences.",
+      "btn_text": "Discover more",
+      "btn_url": "/"
+    },
+    {
+      "id": "5",
+      "lang": "en",
+      "title": "Discover new destinations",
+      "vid_url": "/images/slider/slide5.mp4",
+      "descr": "Find hidden gems and popular travel spots today.",
+      "btn_text": "Discover more",
+      "btn_url": "/"
+    },
+    {
+      "id": "6",
+      "lang": "en",
+      "title": "Your journey starts here",
+      "vid_url": "/images/slider/slide6.mp4",
+      "descr": "Plan your perfect trip with our expert guides.",
+      "btn_text": "Discover more",
+      "btn_url": "/"
+    },
+    {
+      "id": "7",
+      "lang": "en",
+      "title": "Start your adventure today",
+      "vid_url": "/images/slider/slide7.mp4",
+      "descr": "Begin your journey with us and explore freely.",
+      "btn_text": "Discover more",
+      "btn_url": "/"
+    },
+    {
+      "id": "8",
+      "lang": "en",
+      "title": "Your journey starts here",
+      "vid_url": "/images/slider/slide8.mp4",
+      "descr": "Find inspiration for your next travel destination.",
+      "btn_text": "Discover more",
+      "btn_url": "/"
+    },
+    {
+      "id": "9",
+      "lang": "ru",
+      "title": "Добро пожаловать в наш портал",
+      "vid_url": "/images/slider/slide1.mp4",
+      "descr": "Испытайте удобство бронирования путешествий.",
+      "btn_text": "Узнать больше",
+      "btn_url": "/"
+    },
+    {
+      "id": "10",
+      "lang": "ru",
+      "title": "Мечтай. Исследуй. Открывай.",
+      "vid_url": "/images/slider/slide2.mp4",
+      "descr": "Присоединяйтесь к незабываемым путешествиям.",
+      "btn_text": "Узнать больше",
+      "btn_url": "/"
+    },
+    {
+      "id": "11",
+      "lang": "ru",
+      "title": "Исследуй удивительные страны",
+      "vid_url": "/images/slider/slide3.mp4",
+      "descr": "Откройте уникальные культуры и пейзажи.",
+      "btn_text": "Узнать больше",
+      "btn_url": "/"
+    },
+    {
+      "id": "12",
+      "lang": "ru",
+      "title": "Невероятные приключения ждут вас",
+      "vid_url": "/images/slider/slide4.mp4",
+      "descr": "Отправляйтесь в захватывающие приключения.",
+      "btn_text": "Узнать больше",
+      "btn_url": "/"
+    },
+    {
+      "id": "13",
+      "lang": "ru",
+      "title": "Откройте удивительные новые места",
+      "vid_url": "/images/slider/slide5.mp4",
+      "descr": "Найдите скрытые сокровища и популярные места.",
+      "btn_text": "Узнать больше",
+      "btn_url": "/"
+    },
+    {
+      "id": "14",
+      "lang": "ru",
+      "title": "Ваше путешествие начинается",
+      "vid_url": "/images/slider/slide6.mp4",
+      "descr": "Планируйте идеальное путешествие с нашими гидами.",
+      "btn_text": "Узнать больше",
+      "btn_url": "/"
+    },
+    {
+      "id": "15",
+      "lang": "ru",
+      "title": "Начните путешествие сегодня",
+      "vid_url": "/images/slider/slide7.mp4",
+      "descr": "Отправляйтесь с нами и исследуйте мир.",
+      "btn_text": "Узнать больше",
+      "btn_url": "/"
+    },
+    {
+      "id": "16",
+      "lang": "ru",
+      "title": "Ваше приключение начинается",
+      "vid_url": "/images/slider/slide8.mp4",
+      "descr": "Найдите вдохновение для новых путешествий.",
+      "btn_text": "Узнать больше",
+      "btn_url": "/"
+    }
+  ],
+  "slider_controls": [
+    {
+      "id": 1,
+      "prev_btn_icon_url": "/images/slider/left-arrow.png",
+      "next_btn_icon_url": "/images/slider/right-arrow.png"
+    }
+  ],
+  "about_us": [
+    {
+      "id": "0ac5",
+      "lang": "en",      
+      "heading": "ABOUT US",
+      "vid_url": "/images/about_us/about_us.mp4",
+      "vid_text": "Travel Beyond",
+      "sub_heading": "Why Travel with Us?",
+      "descr": "Embark on unforgettable journeys with us as we take you to the most breathtaking destinations around the globe. From serene beaches to vibrant cities, we specialize in creating personalized travel experiences. Let us handle the details while you create memories that will last a lifetime.",
+      "btn_text": "Learn more",
+      "btn_url": "#"
+    },
+    {
+      "id": "0940",
+      "lang": "ru",      
+      "heading": "О НАС",
+      "vid_url": "/images/about_us/about_us.mp4",
+      "vid_text": "Путешествуйте далеко",
+      "sub_heading": "Почему путешествовать с нами?",
+      "descr": "Отправьтесь в незабываемые путешествия с нами, и мы проведем вас в самые захватывающие уголки мира. От спокойных пляжей до ярких городов — мы специализируемся на создании персонализированных путешествий. Дайте нам позаботиться о деталях, а вы создайте воспоминания, которые останутся с вами на всю жизнь.",
+      "btn_text": "Узнать больше",
+      "btn_url": "#"
+    }
+  ],
+  "gallery_heading": [
+    {
+      "id": "dsv5",
+      "lang": "en",      
+      "heading": "GALLERY"
+    },
+    {
+      "id": "s5sv",
+      "lang": "ru",      
+      "heading": "ГАЛЕРЕЯ"
+    }
+  ],
+  "gallery": [
+    {
+      "id": "1",
+      "lang": "en",
+      "discount": "10%",
+      "img_url": "/images/gallery/g1-london.png",
+      "title": "London",
+      "price": 12.99
+    },
+    {
+      "id": "2",
+      "lang": "en",
+      "discount": "15%",
+      "img_url": "/images/gallery/g2-dubai.png",
+      "title": "Dubai",
+      "price": 15.49
+    },
+    {
+      "id": "3",
+      "lang": "en",
+      "discount": "20%",
+      "img_url": "/images/gallery/g3-paris.png",
+      "title": "Paris",
+      "price": 13.99
+    },
+    {
+      "id": "4",
+      "lang": "en",
+      "discount": "15%",
+      "img_url": "/images/gallery/g4-montenegro.png",
+      "title": "Montenegro",
+      "price": 14.99
+    },
+    {
+      "id": "5",
+      "lang": "en",
+      "discount": "30%",
+      "img_url": "/images/gallery/g5-egypt.png",
+      "title": "Egypt",
+      "price": 10.99
+    },
+    {
+      "id": "6",
+      "lang": "en",
+      "discount": "15%",
+      "img_url": "/images/gallery/g6-australia.png",
+      "title": "Australia",
+      "price": 16.49
+    },
+    {
+      "id": "7",
+      "lang": "en",
+      "discount": "10%",
+      "img_url": "/images/gallery/g7-rome.png",
+      "title": "Rome",
+      "price": 14.49
+    },
+    {
+      "id": "8",
+      "lang": "en",
+      "discount": "25%",
+      "img_url": "/images/gallery/g8-sakura.png",
+      "title": "Sakura",
+      "price": 17.99
+    },
+    {
+      "id": "9",
+      "lang": "en",
+      "discount": "10%",
+      "img_url": "/images/gallery/g9-ovchovitsa.png",
+      "title": "Ovchovitsa",
+      "price": 11.49
+    },
+    {
+      "id": "10",
+      "lang": "ru",
+      "discount": "10%",
+      "img_url": "/images/gallery/g1-london.png",
+      "title": "Лондон",
+      "price": 12.99
+    },
+    {
+      "id": "11",
+      "lang": "ru",
+      "discount": "15%",
+      "img_url": "/images/gallery/g2-dubai.png",
+      "title": "Дубай",
+      "price": 15.49
+    },
+    {
+      "id": "12",
+      "lang": "ru",
+      "discount": "20%",
+      "img_url": "/images/gallery/g3-paris.png",
+      "title": "Париж",
+      "price": 13.99
+    },
+    {
+      "id": "13",
+      "lang": "ru",
+      "discount": "15%",
+      "img_url": "/images/gallery/g4-montenegro.png",
+      "title": "Черногория",
+      "price": 14.99
+    },
+    {
+      "id": "14",
+      "lang": "ru",
+      "discount": "30%",
+      "img_url": "/images/gallery/g5-egypt.png",
+      "title": "Египет",
+      "price": 10.99
+    },
+    {
+      "id": "15",
+      "lang": "ru",
+      "discount": "15%",
+      "img_url": "/images/gallery/g6-australia.png",
+      "title": "Австралия",
+      "price": 16.49
+    },
+    {
+      "id": "16",
+      "lang": "ru",
+      "discount": "10%",
+      "img_url": "/images/gallery/g7-rome.png",
+      "title": "Рим",
+      "price": 14.49
+    },
+    {
+      "id": "17",
+      "lang": "ru",
+      "discount": "25%",
+      "img_url": "/images/gallery/g8-sakura.png",
+      "title": "Сакура",
+      "price": 17.99
+    },
+    {
+      "id": "18",
+      "lang": "ru",
+      "discount": "10%",
+      "img_url": "/images/gallery/g9-ovchovitsa.png",
+      "title": "Овчовица",
+      "price": 11.49
+    }
+  ],
+  "reviews_heading": [
+    {
+      "id": "as88bm",
+      "lang": "en",
+      "title": "CUSTOMER'S REVIEW"
+    },
+    {
+      "id": "af8f5n",
+      "lang": "ru",
+      "title": "ОТЗЫВЫ ПОКУПАТЕЛЕЙ"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "1en45",
+      "lang": "en",
+      "img_url": "images/reviews/review1.png",
+      "name": "Emily Johnson",
+      "review": "This service exceeded my expectations. Everything was handled quickly and professionally."
+    },
+    {
+      "id": "2en56",
+      "lang": "en",
+      "img_url": "images/reviews/review2.png",
+      "name": "Sophia Martinez",
+      "review": "This service exceeded my expectations. Everything was handled quickly and professionally."
+    },
+    {
+      "id": "3en67",
+      "lang": "en",
+      "img_url": "images/reviews/review3.png",
+      "name": "Olivia Brown",
+      "review": "This service exceeded my expectations. Everything was handled quickly and professionally."
+    },
+    {
+      "id": "4en78",
+      "lang": "en",
+      "img_url": "images/reviews/review4.png",
+      "name": "Isabella Davis",
+      "review": "This service exceeded my expectations. Everything was handled quickly and professionally."
+    },
+    {
+      "id": "5en89",
+      "lang": "en",
+      "img_url": "images/reviews/review5.png",
+      "name": "Ava Wilson",
+      "review": "This service exceeded my expectations. Everything was handled quickly and professionally."
+    },
+    {
+      "id": "1ru45",
+      "lang": "ru",
+      "img_url": "images/reviews/review1.png",
+      "name": "Эмили Джонсон",
+      "review": "Сервис просто отличный! Быстро, качественно и профессионально. Рекомендую всем!"
+    },
+    {
+      "id": "2ru56",
+      "lang": "ru",
+      "img_url": "images/reviews/review2.png",
+      "name": "София Мартинес",
+      "review": "Сервис просто отличный! Быстро, качественно и профессионально. Рекомендую всем!"
+    },
+    {
+      "id": "3ru67",
+      "lang": "ru",
+      "img_url": "images/reviews/review3.png",
+      "name": "Оливия Браун",
+      "review": "Сервис просто отличный! Быстро, качественно и профессионально. Рекомендую всем!"
+    },
+    {
+      "id": "4ru78",
+      "lang": "ru",
+      "img_url": "images/reviews/review4.png",
+      "name": "Изабелла Дэвис",
+      "review": "Сервис просто отличный! Быстро, качественно и профессионально. Рекомендую всем!"
+    },
+    {
+      "id": "5ru89",
+      "lang": "ru",
+      "img_url": "images/reviews/review5.png",
+      "name": "Ава Уилсон",
+      "review": "Сервис просто отличный! Быстро, качественно и профессионально. Рекомендую всем!"
+    }
+  ],
+  "contact_us": [
+    {
+      "id": "fdfe",
+      "lang": "en",
+      "heading": "CONTACT US",
+      "img_url": "/images/contact_us/contact.png",
+      "map_url": "https://maps.google.com/?q=Komitas+59,Yerevan",
+      "map_text": "View on map",
+      "form_heading": "Get In Touch",
+      "form_input_name_placeholder": "Enter your name",
+      "form_input_email_placeholder": "Enter your email",
+      "form_textarea_placeholder": "Enter your message",
+      "btn_text": "Send Message",
+      "message_send_ok": "Message sent successfully!",
+      "message_send_error": "Failed to send the message."
+    },
+    {
+      "id": "57d0",
+      "lang": "ru",
+      "heading": "СВЯЖИТЕСЬ С НАМИ",
+      "img_url": "/images/contact_us/contact.png",
+      "map_url": "https://maps.google.com/?q=Komitas+59,Yerevan",
+      "map_text": "Посмотреть на карте",
+      "form_heading": "Свяжитесь с нами",
+      "form_input_name_placeholder": "Введите ваше имя",
+      "form_input_email_placeholder": "Введите ваш email",
+      "form_textarea_placeholder": "Введите ваше сообщение",
+      "btn_text": "Отправить сообщение",
+      "message_send_ok": "Сообщение успешно отправлено!",
+      "message_send_error": "Не удалось отправить сообщение."
+    }
+  ],
+  "footer": [
+    {
+      "id": "quick-links-1-en",
+      "lang": "en",
+      "title": "Quick Links",
+      "links": "Home/About Us/Gallery/Reviews/Contact"
+    },
+    {
+      "id": "extra-links-2-en",
+      "lang": "en",
+      "title": "Extra Links",
+      "links": "My Account/My Order/My Favorite/Wishlist/Help Center"
+    },
+    {
+      "id": "locations-3-en",
+      "lang": "en",
+      "title": "Locations",
+      "links": "India/USA/Japan/France/China"
+    },
+    {
+      "id": "social-links-4-en",
+      "lang": "en",
+      "title": "Social Links",
+      "links": "Youtube/Instagram/Facebook/Linkedin/Twitter"
+    },
+    {
+      "id": "quick-links-1-ru",
+      "lang": "ru",
+      "title": "Быстрые ссылки",
+      "links": "Главная/О нас/Галерея/Отзывы/Контакты"
+    },
+    {
+      "id": "extra-links-2-ru",
+      "lang": "ru",
+      "title": "Прочие ссылки",
+      "links": "Мой аккаунт/Мой заказ/Избранное/Список желаний/Центр помощи"
+    },
+    {
+      "id": "locations-3-ru",
+      "lang": "ru",
+      "title": "Расположение",
+      "links": "Индия/США/Япония/Франция/Китай"
+    },
+    {
+      "id": "social-links-4-ru",
+      "lang": "ru",
+      "title": "Социальные сети",
+      "links": "Ютуб/Инстаграм/Фейсбук/Линкедин/Твиттер"
+    }
+  ]
+}

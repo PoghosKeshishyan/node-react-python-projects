@@ -1,0 +1,26 @@
+body {
+  padding: 50px;
+  font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
+}
+
+a {
+  color: #DB2777;
+  font-size: 18px;
+  margin-bottom: 5px;
+  display: block;
+  text-decoration: none;
+  padding: 8px;
+
+  &:hover {
+    background: #db277813;
+  }
+}
+
+a span {
+  display: inline-block;
+  background-color: #DB2777;
+  color: #fff;
+  width: 70px;
+  padding: 3px 0;
+  text-align: center;
+}

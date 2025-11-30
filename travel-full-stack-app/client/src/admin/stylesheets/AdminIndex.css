@@ -1,0 +1,56 @@
+@import './AdminLoginPage.css';
+@import './AdminDashboard.css';
+@import './AdminNavbar.css';
+@import './AdminSidebar.css';
+@import './AdminContent.css';
+@import './AdminLoading.css';
+@import './AdminSelectLanguage.css';
+@import './AdminAddPage.css';
+@import './AdminEditPage.css';
+@import './AdminCollectionFilesPage.css';
+@import './AdminMessagesPage.css';
+
+::selection {
+    background-color: #45556C;
+    color: #fff;
+}
+
+.go-back-btn {
+    position: absolute;
+    top: 140px;
+    left: 60px;
+    font-size: 1.6rem;
+    border: 2px solid #45556C;
+    border-radius: 50%;
+    padding: 10px 15px;
+    color: #45556C;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+
+    &:hover {
+        background-color: #45556C;
+        color: #fff;
+    }
+}
+
+::selection {
+    background-color: #45556C;
+    color: #fff;
+}
+
+.go-back-btn {
+    position: absolute;
+    top: 140px;
+    left: 60px;
+    font-size: 1.6rem;
+    border: 2px solid #45556C;
+    border-radius: 50%;
+    padding: 10px 15px;
+    color: #45556C;
+    cursor: pointer;
+
+    &:hover {
+        background-color: #45556C;
+        color: #fff;
+    }
+}

@@ -1,0 +1,26 @@
+<div class="action-page">
+  <h2>{{title}}</h2>
+
+  <form method="post" action="/admin/{{active}}/edit/{{data.id}}">
+    <label>Image:</label>
+    <input type="text" name="image" value="{{data.image}}" required />
+
+    <label>Title:</label>
+    <input type="text" name="title" value="{{data.title}}" required />
+
+    <label>Description:</label>
+    <input type="text" name="description" value="{{data.description}}" required />
+
+    <label>Button text:</label>
+    <input type="text" name="btn_text" value="{{data.btn_text}}" required />
+
+    <label>Button URL:</label>
+    <input type="text" name="btn_url" value="{{data.btn_url}}" required />
+
+    <button type="submit">Update</button>
+  </form>
+
+  {{#if error}}
+  <p class="error-text">{{error}}</p>
+  {{/if}}
+</div>

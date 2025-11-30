@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    border: none;
+    outline: none;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: "Roboto", serif;
+}
+
+:root {
+    --white: #ffffff;
+    --gray: #efefef;
+    --gray-2: #e1e1e1;
+    --green: #66c05d;
+    --black: #000000;
+}
+
+*::selection {
+    background: var(--green);
+    color: var(--white);
+}
+
+body {
+    background: var(--gray);
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    width: 95%;
+    margin: 0 auto;
+}
+
+.heading {
+    padding: 40px 0;
+}
+
+.btn {
+    padding: 10px 40px;
+    font-size: 14px;
+    letter-spacing: 0.05em;
+    border-radius: 40px;
+    border: 2px solid;
+    transition: .1s linear;
+    width: max-content;
+    display: block;
+}
+
+.btn.white {
+    color: var(--white);
+    border-color: var(--white);
+
+    &:hover {
+        background: var(--white);
+        color: var(--green);
+    }
+}
+
+.btn.green {
+    color: var(--green);
+    border-color: var(--green);
+
+    &:hover {
+        background: var(--green);
+        color: var(--white);
+    }
+}
+
+@media (max-width: 500px) {
+    .container {
+        width: 90%;
+    }
+}

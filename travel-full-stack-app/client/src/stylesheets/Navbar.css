@@ -1,0 +1,45 @@
+.Navbar a {
+    font-size: 20px;
+    padding: 1rem;
+    color: #093169;
+
+    &:hover {
+        color: #2d65b3;
+    }
+}
+
+@media (max-width:900px) {
+    .Navbar a {
+        font-size: 18px;
+    }
+}
+
+@media (max-width:768px) {
+    .Navbar {
+        position: absolute;
+        top: 100%;
+        right: 0;
+        left: 0;
+        background: linear-gradient(to right, #82cff0, #4061e4, #30c6dd, #d691e8);
+        border-top: .1rem solid rgba(255, 255, 255, .2);
+        padding: .2rem 2rem;
+        clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+    }
+
+    .Navbar.active {
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    }
+
+    .Navbar a {
+        display: block;
+        border-radius: .5rem;
+        padding: .8rem 1rem;
+        margin: .8rem 0;
+        background: rgba(0, 0, 0, 0.167);
+        color: #fff;
+
+        &:hover {
+            color: hwb(286 49% 0%);
+        }
+    }
+}

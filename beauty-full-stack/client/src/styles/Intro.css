@@ -1,0 +1,26 @@
+.Intro {
+    /* background-image: url(../../public//images/intro-bg.png); */
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.Intro .content {
+    height: 605px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 50px;
+}
+
+.Intro .content .title {
+    font-size: 48px;
+    color: var(--white);
+}
+
+.Intro .content .descr {
+    font-size: 14px;
+    line-height: 143%;
+    color: var(--white);
+    max-width: 310px;
+}

@@ -1,0 +1,28 @@
+.Offers .chairs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.Offers .chairs .chair {
+    background: var(--white);
+    flex: 270px;
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.Offers .chairs .chair .descr {
+    font-size: 14px;
+    text-align: center;
+    line-height: 141%;
+    width: 134px;
+}
+
+.Offers .chairs .chair .price {
+    font-weight: 500;
+    font-size: 21px;
+    letter-spacing: 0.05em;
+}

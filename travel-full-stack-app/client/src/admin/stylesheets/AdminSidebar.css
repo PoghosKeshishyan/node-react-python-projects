@@ -1,0 +1,43 @@
+.AdminSidebar {
+    width: 221px;
+}
+
+.AdminSidebar aside {
+    position: fixed;
+    top: 62px;
+    z-index: 1001;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 15px;
+    width: 220px;
+    height: 100vh;
+    background: #fff;
+    box-shadow: 1px 0 10px #acb2ba;
+}
+
+.AdminSidebar aside .admin-sidebar-btn {
+    font-size: 15px;
+    border-bottom: 1px solid #acb2ba;
+    text-align: left;
+    padding: 8px 6px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    &:hover {
+        background : #ddd;
+    }
+}
+
+.AdminSidebar aside .admin-sidebar-btn::after {
+    content: "\f105";
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+}
+
+.AdminSidebar aside .admin-sidebar-btn.active {
+    color: #fff;
+    background: #45556C;
+    border-color: #ddd;
+}
